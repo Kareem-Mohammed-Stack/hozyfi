@@ -1,0 +1,6 @@
+# Shopify CLI theme configuration for Hozyfi
+# Working directory: C:\Users\zezos\OneDrive\Desktop\orca\Hozyfi
+
+[environments.default]
+store = "hozyfi-j40tpyx0.myshopify.com"
+path = "."

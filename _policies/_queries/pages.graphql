@@ -1,0 +1,10 @@
+query {
+  pages(first: 50) {
+    nodes {
+      id
+      handle
+      title
+      templateSuffix
+    }
+  }
+}

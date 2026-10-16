@@ -1,0 +1,14 @@
+mutation {
+  about: pageCreate(page: {title: "About Us", handle: "about-us", templateSuffix: "about-us", isPublished: true, body: "<p>Hozyfi is an online store for the products in this catalog.</p>"}) {
+    page { id handle }
+    userErrors { field message }
+  }
+  faq: pageCreate(page: {title: "FAQ", handle: "faq", templateSuffix: "faq", isPublished: true, body: "<p>Shipping, returns, and order questions.</p>"}) {
+    page { id handle }
+    userErrors { field message }
+  }
+  gallery: pageCreate(page: {title: "Gallery", handle: "gallery", templateSuffix: "gallery", isPublished: true, body: "<p>Product photos are on each product page.</p>"}) {
+    page { id handle }
+    userErrors { field message }
+  }
+}

@@ -1,0 +1,8 @@
+{%- liquid
+  assign chosen = color
+  assign chosen_key = chosen | downcase
+  if chosen == blank or chosen_key == '#2a5bff'
+    assign chosen = settings.color_accent
+  endif
+  echo chosen
+-%}
